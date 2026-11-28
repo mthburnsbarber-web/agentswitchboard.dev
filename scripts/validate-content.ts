@@ -42,14 +42,14 @@ const AgentSchema = z
     wellKnownUrl: z.string().url().optional(),
     agentCardJson: z.string().optional(),
     categories: z
-      .array(z.string().refine((s) => validCategorySlugs.has(s), (s) => ({ message: `unknown category "${s}"` })))
+      .array(z.string().refine((s) => validCategorySlugs.has(s), { error: (iss) => `unknown category "${String(iss.input)}"` }))
       .min(1)
       .max(3),
     tags: z.array(
       z
         .string()
         .regex(SLUG, 'tags must be kebab-case')
-        .refine((t) => !GENERIC_TAGS.has(t), (t) => ({ message: `tag "${t}" is too generic` }))
+        .refine((t) => !GENERIC_TAGS.has(t), { error: (iss) => `tag "${String(iss.input)}" is too generic` })
     ),
     skills: z.array(SkillSchema),
     authType: z.enum(['apiKey', 'oauth2', 'bearer', 'none']),
