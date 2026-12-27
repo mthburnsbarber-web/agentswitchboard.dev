@@ -39,6 +39,8 @@
     "sharp": "^0.35.5",
     "mcp-handler": {
       "@modelcontextprotocol/sdk": "$@modelcontextprotocol/sdk"
-    }
+    },
+    "glob@13": "^14.0.6",
+    "minimatch@10 - 11": "^11.0.8"
   }
 }
