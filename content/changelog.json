@@ -1,6 +1,12 @@
 [
   {
     "action": "added",
+    "slug": "utah",
+    "name": "Utah",
+    "date": "2026-12-30"
+  },
+  {
+    "action": "added",
     "slug": "tableau-mcp",
     "name": "Tableau MCP",
     "date": "2026-08-15"
