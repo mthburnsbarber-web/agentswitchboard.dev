@@ -1,0 +1,56 @@
+{
+  "id": "utah",
+  "name": "Utah",
+  "slug": "utah",
+  "description": "Review software, analyze logs and research authorized cybersecurity issues through a web workspace, streaming API, MCP server and terminal CLI.",
+  "providerName": "Black Label Tech",
+  "providerUrl": "https://blacklabeltec.com/",
+  "agentUrl": "https://aithatsee.com/",
+  "categories": [
+    "security",
+    "code-devtools",
+    "research"
+  ],
+  "tags": [
+    "application-security",
+    "code-review",
+    "incident-triage",
+    "developer-api",
+    "mcp-server",
+    "terminal-cli",
+    "binary-analysis"
+  ],
+  "skills": [
+    {
+      "id": "review-code",
+      "name": "Code Review",
+      "description": "Review source code and authentication flows for software engineering and identify findings that need validation."
+    },
+    {
+      "id": "triage-logs",
+      "name": "Log Triage",
+      "description": "Organize logs and incident evidence for defensive triage while separating observed facts from hypotheses."
+    },
+    {
+      "id": "connect-mcp",
+      "name": "MCP Integration",
+      "description": "Connect supported clients through Utah's documented MCP server and use API keys for authorized developer workflows."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "premium",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "mcp",
+    "cli",
+    "browser-extension"
+  ],
+  "createdAt": "2026-12-30T00:00:00Z",
+  "updatedAt": "2026-12-30T00:00:00Z"
+}
